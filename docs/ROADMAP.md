@@ -11,11 +11,11 @@ reconsider the approach rather than pushing through.
 ## Week 1 — Backend foundations
 
 ### T1 · Repository skeleton and tooling — 3h
-- [ ] `backend/pyproject.toml` with FastAPI, SQLAlchemy 2.0, asyncpg, Alembic, Pydantic v2, arq, structlog, pytest, ruff, mypy
-- [ ] `Makefile` with `up`, `install`, `test`, `lint`, `types`, `check`
-- [ ] `docker-compose.yml` for Postgres 16 and Redis 7
-- [ ] `.env.example` and `core/config.py` loading settings with Pydantic Settings
-- [ ] `.github/workflows/ci.yml` running lint, types and unit tests
+- [x] `backend/pyproject.toml` with FastAPI, SQLAlchemy 2.0, asyncpg, Alembic, Pydantic v2, arq, structlog, pytest, ruff, mypy
+- [x] `Makefile` with `up`, `install`, `test`, `lint`, `types`, `check`
+- [x] `docker-compose.yml` for Postgres 16 and Redis 7
+- [x] `.env.example` and `core/config.py` loading settings with Pydantic Settings
+- [x] `.github/workflows/ci.yml` running lint, types and unit tests
 
 **Done when:** `make up && make install && make check` succeeds on a clean clone.
 
