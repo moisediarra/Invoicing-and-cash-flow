@@ -141,5 +141,4 @@ The MCP server is the part a reviewer will look at hardest. Get these right:
 - **Audience validation.** The server validates that the access token was issued for it.
   Never accept or forward a token issued for something else.
 
-Test MCP tools with the MCP Inspector and with integration tests that drive the server
-through a real client session.
+Test MCP tools with the MCP Inspector and with integration tests that drive the server through a real client session.
